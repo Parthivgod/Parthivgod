@@ -16,8 +16,6 @@ Can a model turn a task description into a playable environment? This [120-task 
 **[CodeForge](https://github.com/Parthivgod/CodeForge)** · Tree-sitter, FastAPI, React<br>
 Explore how a monolith could be split into services. Inspect the dependency graph and review candidate boundaries before changing the code.
 
-## Simulation and games
+## Autonomous racing simulation
 
 **[F1TENTH track transfer](https://github.com/Parthivgod/f1tenth-track-transfer)** · A frozen imitation policy completed 80 of 80 simulated laps across four circuits at 2 m/s in one evaluation.
-
-**[Pocket Heist](https://github.com/Parthivgod/pocket-heist)** · A deterministic stealth game with matching results for 100 seeds in Node.js and Chromium.
